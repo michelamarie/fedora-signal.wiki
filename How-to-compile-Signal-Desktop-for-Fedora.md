@@ -29,7 +29,9 @@ Open package.json with your favourite editor.
 Locate the 'target' parameter at around line 316. It will likely be set to 'deb' as Ubuntu is the only Linux platform that the Signal people make official builds for. Change it to "Appimage". You may also be able to set this to "rpm", though I was not able to successfully get it to build an RPM when I first tried that. I did not try very hard, as appimage works well in this particular case. 
 
 `331       "target": [`
+
 `332         "Appimage"`
+
 `333       ],`
 
 ### Start the build procedure with Yarn
