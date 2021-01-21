@@ -41,6 +41,9 @@ Move the appimage package to a good location, like somewhere in your home direct
 
  
 
+
+***
+
 _Sources:_
 
 _https://www.andreafortuna.org/2019/03/27/how-to-build-signal-desktop-on-linux/_
