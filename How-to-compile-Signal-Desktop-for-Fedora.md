@@ -1,6 +1,8 @@
 # How to build the Signal Messenger desktop client from source
 
-This procedure will likely work on Fedora 31, 32, and 33, but not earlier versions of Fedora, or any version of CentOS. That is due to the fact that the Signal people (frustratingly) statically link some of the sqlcipher and OpenSSL libraries (possibly to ensure the latest version is used). So the build may fail if those libraries are not just the right version, and even if the source builds in such a case, the application may crash immediately after starting. Hopefully the Signal developers come up with a better way to ensure all the application's components are current and secure without breaking all non-Ubuntu builds. O_o 
+**This procedure will likely work on Fedora 31, 32, and 33, but not earlier versions of Fedora, or any version of RHEL/OL/CentOS.**
+
+The reason Signal Desktop can not be built on RHEL, Oracle Linux, or CentOS earlier versions of Fedora is _(as I understand it. I could be wrong)_ due to the fact that the Signal people (frustratingly) statically link some of the sqlcipher and OpenSSL libraries (possibly to ensure the latest version is used). So the build may fail if those libraries are not just the right version, and even if the source builds in such a case, the application may crash immediately after starting. Hopefully the Signal developers come up with a better way to ensure all the application's components are current and secure without breaking all non-Ubuntu builds. O_o 
 
 ### Install build kit package group, and other compile and build tools 
 
