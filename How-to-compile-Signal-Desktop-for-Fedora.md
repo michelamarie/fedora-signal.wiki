@@ -41,7 +41,7 @@ Locate the 'target' parameter at around line 316. It will likely be set to 'deb'
 When the build process is finally complete (and if it is successful, of course) an appimage package will be in the ../release/ subdirectory. 
 
 
-Move the appimage package to a good location, like somewhere in your home directory. Then you can make a KDE or Gnome launcher that points to that appimage package. Click the new launcher icon to run Signal. Done!  :)
+Move the appimage package to a good location, like somewhere in your home directory. Then you can make a KDE or Gnome launcher _(or one for whatever desktop you use)_ that points to that appimage package. Click the new launcher icon to run Signal. Done!  :)
 
  
 
